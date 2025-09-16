@@ -1,6 +1,40 @@
-# Startupus UI/UX Component Library
+# 🎨 Startupus UI/UX Component Library
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat&logo=tailwind-css&logoColor=white)](https://tailwindcss.com/)
+[![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)](https://reactjs.org/)
 
 Библиотека UI/UX компонентов для всех проектов компании Startupus, основанная на TailGrids и содержащая готовые шаблоны и компоненты для веб-разработки.
+
+## 🚀 Быстрый старт
+
+### HTML компоненты
+```bash
+cd html-pro-components-main
+npm install
+npm run build-css
+```
+
+### React компоненты
+```bash
+cd react-pro-components-main
+npm install
+npm run dev
+```
+
+### HTML шаблоны
+```bash
+cd html-templates/[template-name]
+npm install
+# Откройте index.html в браузере
+```
+
+### React шаблоны
+```bash
+cd react-templates-main/[template-name]
+npm install
+npm run dev
+```
 
 ## Структура проекта
 
@@ -168,9 +202,33 @@ npm run dev
 - **Support**: [Техническая поддержка](https://tailgrids.com/support)
 - **Twitter**: [@tailgrids](https://twitter.com/tailgrids)
 
+## 🤝 Контрибьюция
+
+Мы приветствуем вклад в развитие библиотеки! Вот как вы можете помочь:
+
+1. **Fork** репозиторий
+2. Создайте **feature branch** (`git checkout -b feature/amazing-feature`)
+3. Зафиксируйте изменения (`git commit -m 'Add some amazing feature'`)
+4. Отправьте в branch (`git push origin feature/amazing-feature`)
+5. Откройте **Pull Request**
+
+### Области для контрибьюции:
+- 🎨 Новые компоненты и шаблоны
+- 🐛 Исправление багов
+- 📚 Улучшение документации
+- ⚡ Оптимизация производительности
+- 🧪 Добавление тестов
+
 ## 📄 Лицензия
 
 MIT License - все компоненты и шаблоны свободны для использования в коммерческих и некоммерческих проектах.
+
+## 📞 Поддержка
+
+- **GitHub Issues**: [Сообщить о проблеме](https://github.com/startupus/ui-ux-components/issues)
+- **Discord**: [Присоединиться к сообществу](https://pimjo.com/discord)
+- **Support**: [Техническая поддержка](https://tailgrids.com/support)
+- **Twitter**: [@tailgrids](https://twitter.com/tailgrids)
 
 ---
 
