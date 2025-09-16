@@ -12,7 +12,7 @@
 gh auth login
 
 # Создание репозитория
-gh repo create ui-template --public --description "UI/UX Component Library for Situs project - Collection of HTML and React components based on TailGrids"
+gh repo create ui-template --public --description "UI/UX Component Library for Startupus company projects - Collection of HTML and React components based on TailGrids"
 
 # Инициализация git в локальной папке
 cd "/Users/dmitriy/Google Диск/Проекты курсор/Situs/UI:UX Component"
@@ -31,7 +31,7 @@ git push -u origin main
 1. Перейдите на [GitHub.com](https://github.com)
 2. Нажмите "New repository"
 3. Название: `ui-template`
-4. Описание: `UI/UX Component Library for Situs project - Collection of HTML and React components based on TailGrids`
+4. Описание: `UI/UX Component Library for Startupus company projects - Collection of HTML and React components based on TailGrids`
 5. Выберите "Public"
 6. НЕ инициализируйте с README, .gitignore или лицензией (они уже есть)
 7. Нажмите "Create repository"
